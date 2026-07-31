@@ -1,0 +1,36 @@
+:root {
+  --bg-primary: #ffffff;
+  --text-primary: #1e293b;
+  --accent-color: #2563eb;
+  --card-bg: #f8fafc;
+  --border-color: #e2e8f0;
+  --transition-speed: 0.3s;
+}
+
+[data-theme='dark'] {
+  --bg-primary: #0f172a;
+  --text-primary: #f8fafc;
+  --accent-color: #38bdf8;
+  --card-bg: #1e293b;
+  --border-color: #334155;
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  transition: background-color var(--transition-speed), color var(--transition-speed);
+  font-family: system-ui, -apple-system, sans-serif;
+  margin: 0;
+}
+/* Universal icon & text layout alignment */
+a, button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+ul li a {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
